@@ -1,0 +1,57 @@
+# Copy this file to config.yaml and replace every {PLACEHOLDER}.
+# Do not put passwords in this file. Credentials are environment variable names only.
+# Set those variables in the host environment or the platform's secret store.
+
+store:
+  number: "{STORE_NUMBER}"
+  franchise_id: "{FRANCHISE_ID}"
+  store_filter_code: "{STORE_FILTER_CODE}"
+  timezone: "{TIMEZONE}"
+  gateway_username: "{GATEWAY_USERNAME}"   # username only, never a password
+  harri_store_label: "{HARRI_STORE_LABEL}"
+  altametrics_store_id: "{ALTAMETRICS_STORE_ID}"
+  altametrics_username: "{ALTAMETRICS_USERNAME}"  # username only
+
+urls:
+  gateway: "{GATEWAY_URL}"   # official LCE Gateway base URL, typically https://www.lcegateway.com
+  harri: "https://harri.com"
+  # altametrics: set only if the owner gives a store entry URL
+
+delivery:
+  results_contact: "{RESULTS_CONTACT}"
+  comms_group: "{COMMS_GROUP}"
+  leaders_group: "{LEADERS_GROUP}"
+  posting_profile: "{POSTING_PROFILE}"  # signed-in Harri display name that must match before posting
+  second_language: "{SECOND_LANGUAGE}"  # empty means English-only DO sheet
+
+labor:
+  week_start: "{LABOR_WEEK_START}"
+  chart: "{LABOR_CHART}"
+  show_net_sales: "{SHOW_NET_SALES}"
+  discount_policy: "{DISCOUNT_POLICY}"
+  local_radius: "{LOCAL_RADIUS}"
+  brief_time: "{BRIEF_TIME}"
+  pack_time: "{PACK_TIME}"
+
+orders:
+  blue_line_vendor: "{BLUE_LINE_VENDOR}"
+  pepsi_vendor: "{PEPSI_VENDOR}"
+  blue_line_deadline: "{BLUE_LINE_DEADLINE}"
+  pepsi_deadline: "{PEPSI_DEADLINE}"
+  delivery_days: "{DELIVERY_DAYS}"
+  count_day: "{COUNT_DAY}"
+  deadline_day: "{DEADLINE_DAY}"
+  deadline_time: "{DEADLINE_TIME}"
+
+rollups:
+  combos: "Include"
+  # Default pizza rollups are in system-prompt.md. Override here only if the owner uses different ones.
+
+# Environment variable NAMES only. Do not write the secret values here.
+credentials:
+  gateway_username_env: GATEWAY_USERNAME
+  gateway_password_env: GATEWAY_PASSWORD
+  harri_username_env: HARRI_USERNAME
+  harri_password_env: HARRI_PASSWORD
+  altametrics_username_env: ALTAMETRICS_USERNAME
+  altametrics_password_env: ALTAMETRICS_PASSWORD
